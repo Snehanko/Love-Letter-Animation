@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Love Letter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="shoot">
+    <div id="envelope">♥</div>
+    <p>A little arrow, just for you</p>
+    <div id="bow" tabindex="0" role="button" aria-label="Shoot the arrow">
+      <svg viewBox="0 0 160 140" width="160">
+        <path d="M15 60 Q80 0 145 60" fill="none" stroke="#9a6236" stroke-width="7" stroke-linecap="round"/>
+        <polyline id="string" points="15,60 80,60 145,60" fill="none" stroke="#b0506c" stroke-width="2"/>
+        <g id="arrow"><path d="M80 60V5" stroke="#7a2e48" stroke-width="3"/><path d="M80 0l-8 14h16z" fill="#d6336c"/></g>
+      </svg>
+    </div>
+    <small>Pull the bow down and let go</small>
+  </section>
+
+  <section id="letter" class="window" hidden>
+    <header>love.exe <span>✕</span></header>
+    <div class="content">
+      <h1 id="question">Will you be mine forever?</h1>
+      <svg id="cat" viewBox="0 0 11 9" width="130" shape-rendering="crispEdges" aria-label="Pixel cat"></svg>
+      <div id="buttons">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+      </div>
+      <p id="message" hidden>Yay! Every day with you is my favourite day ♥</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

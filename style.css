@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; display: grid; place-items: center; overflow: hidden; padding: 16px;
+  background: radial-gradient(circle at 20% 15%, #f6c9e0, #f7ece6 65%); color: #7a2e48;
+  font-family: "Courier New", monospace; font-weight: bold; text-align: center; }
+[hidden] { display: none !important; }
+#shoot { display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 85vh; }
+#envelope { width: 150px; height: 100px; border: 4px solid #b0506c; border-radius: 8px; font-size: 44px;
+  line-height: 110px; color: #d6336c;
+  background: linear-gradient(to bottom right, transparent 49%, #e5a3b8 50%, transparent 52%) left top / 50% 60% no-repeat,
+    linear-gradient(to bottom left, transparent 49%, #e5a3b8 50%, transparent 52%) right top / 50% 60% no-repeat, #fff5f7; }
+#envelope.hit { animation: shake .4s 2; }
+#bow { cursor: grab; touch-action: none; user-select: none; }
+#bow svg { overflow: visible; }
+
+.window { width: min(360px, 100%); background: #fbe3ea; border: 3px solid #b0506c; border-radius: 10px;
+  box-shadow: 8px 8px 0 #b0506c44; animation: pop .5s ease-out; }
+header { display: flex; justify-content: space-between; padding: 6px 12px; background: #e9aec0; border-bottom: 3px solid #b0506c; }
+.content { padding: 24px 16px; display: flex; flex-direction: column; align-items: center; gap: 20px;
+  background-image: linear-gradient(#b0506c22 1px, transparent 1px), linear-gradient(90deg, #b0506c22 1px, transparent 1px);
+  background-size: 14px 14px; }
+h1 { font-size: 1.25rem; }
+#buttons { display: flex; gap: 30px; min-height: 50px; align-items: center; }
+button { font: inherit; padding: 9px 22px; color: #7a2e48; background: #fff; border: 2px solid #b0506c;
+  box-shadow: 3px 3px 0 #b0506c; cursor: pointer; transition: transform .2s; white-space: nowrap; }
+#no.running { position: fixed; transition: left .25s, top .25s; z-index: 5; }
+
+.heart { position: fixed; pointer-events: none; color: #d6336c; animation: fly 1.4s ease-out forwards; }
+@keyframes fly { to { transform: translate(var(--x), var(--y)) rotate(90deg); opacity: 0; } }
+@keyframes shake { 25% { transform: rotate(-8deg); } 75% { transform: rotate(8deg); } }
+@keyframes pop { from { transform: scale(.3); opacity: 0; } }
